@@ -5,7 +5,7 @@ public class Main {
         int bonus; // количество бонусных рублей
         int finalAmount; // итоговое количество денег на счете клиента
 
-        if (amountReplenishment >= 1000) {
+        if (amountReplenishment > 1000) {
             bonus = amountReplenishment / 100;
         } else {
             bonus = 0;
